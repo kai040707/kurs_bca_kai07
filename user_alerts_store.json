@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "mata_uang": "KRW",
+    "direction": "BUY_BELOW",
+    "target": 11200,
+    "chat_id": "8186546159",
+    "active": true,
+    "created_at": "2025-11-21T04:22:19.045Z"
+  },
+  {
+    "id": 2,
+    "mata_uang": "KRW",
+    "direction": "SELL_ABOVE",
+    "target": 11500,
+    "chat_id": "8186546159",
+    "active": true,
+    "created_at": "2025-11-21T04:22:19.047Z"
+  },
+  {
+    "id": 3,
+    "mata_uang": "KRW",
+    "direction": "BUY_BELOW",
+    "target": 12960,
+    "chat_id": "8186546159",
+    "active": true,
+    "created_at": "2025-11-21T04:33:57.977Z"
+  },
+  {
+    "id": 4,
+    "mata_uang": "KRW",
+    "direction": "SELL_ABOVE",
+    "target": 13000,
+    "chat_id": "8186546159",
+    "active": true,
+    "created_at": "2025-11-21T04:33:57.978Z"
+  },
+  {
+    "id": 5,
+    "mata_uang": "KRW",
+    "direction": "BUY_BELOW",
+    "target": 11222,
+    "chat_id": "8186546159",
+    "active": true,
+    "created_at": "2025-11-21T07:45:14.615Z"
+  },
+  {
+    "id": 6,
+    "mata_uang": "KRW",
+    "direction": "SELL_ABOVE",
+    "target": 12311,
+    "chat_id": "8186546159",
+    "active": true,
+    "created_at": "2025-11-21T07:45:14.616Z"
+  }
+]

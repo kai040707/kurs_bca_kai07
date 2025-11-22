@@ -1,0 +1,35 @@
+
+---
+
+## 🧠 `CHANGELOG.md`
+```markdown
+# 🧾 CHANGELOG
+
+## v0.05 – 2025-11-11
+- ✨ Penambahan indikator **RSI (Relative Strength Index)**:
+  - API endpoint `/rsi/:mata_uang`
+  - Grafik RSI (beli & jual) di bagian bawah halaman web.
+  - Sinyal BUY/SELL otomatis.
+- 🧩 Integrasi penuh sistem logging (`logger.js`).
+- 🔍 Filter `tanggal_update LIKE '%WIB%'` untuk mencegah data duplikat salah format.
+- 📊 Perbaikan tampilan grafik tren (30 hari).
+- 💾 Perbaikan database concurrency (busyTimeout = 5000).
+
+## v0.04 – 2025-11-10
+- 🌐 Penambahan web dashboard multi-mata uang.
+- 📅 Endpoint analisis 3 & 7 hari terakhir.
+- 🧮 Penambahan statistik min/max/avg.
+- 🪄 Integrasi `scheduler.js` otomatis setiap 10 menit.
+
+## v0.03 – 2025-11-09
+- ⚙️ Sistem scraping otomatis via `axios + cheerio`.
+- 🗄️ Database SQLite `kurs_erate.db`.
+- 📚 Auto-create tabel dengan `UNIQUE(mata_uang, tanggal_update)`.
+
+## v0.02 – 2025-11-08
+- 🚀 Pembuatan skrip `run_all.bat`.
+- 🪪 Struktur log: `scraper.log`, `scheduler.log`, `webserver.log`.
+
+## v0.01 – 2025-11-07
+- 🧱 Inisialisasi proyek: folder `app_kurs_bca_0.01`.
+- 🧩 Modul dasar `scraper` pertama kali berfungsi.
